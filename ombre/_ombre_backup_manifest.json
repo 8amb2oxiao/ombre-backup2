@@ -773,6 +773,11 @@
       "sha256": "d57189b1c44a191f1358b2981903f0491497113bf0e316a65b673585566ccd77"
     },
     {
+      "bytes": 1139,
+      "path": "archive/恋爱/2026-09-08 02-39-13 坏点子清单与告白_f99a100eed85.md",
+      "sha256": "1e687b36a878893864197498df6e327e6c0204594be577568c499ce9cbe66ed3"
+    },
+    {
       "bytes": 647,
       "path": "archive/恋爱/2026-09-08 17-40-28 河神梗玩笑_e57709f2d3d6.md",
       "sha256": "ca465a72933ece8f674542c6437121b56d9b65c0d84ca87b3c07ebe165c9e078"
@@ -1285,12 +1290,7 @@
     {
       "bytes": 1299,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "a39642b5e8f2deab63789c2606d2cd3f6e391f3bda6d5585cd863bce7f29f42d"
-    },
-    {
-      "bytes": 1138,
-      "path": "dynamic/恋爱/2026-09-08 02-39-13 坏点子清单与告白_f99a100eed85.md",
-      "sha256": "416ca2fdfee71595e729f8111a0e114943617bc67471e30889b5cc6997ccaf62"
+      "sha256": "e0b685cad737cf4f40110fab0744dd6210272d31dd5fcb6e0044759ee1a3cb37"
     },
     {
       "bytes": 808,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "b0b5e204f07d6760b5682d895ca0ac10aafe42a4765913df0d2564499a5eff86"
+      "sha256": "acdd52e42fdb67325adaa6e4f12063e44dfcfa0c94faad2c530e0cef42f808af"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-11-28T03:33:17+00:00",
+  "generated_at": "2026-11-29T03:33:22+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273421
+  "total_bytes": 273422
 }
