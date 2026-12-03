@@ -208,6 +208,21 @@
       "sha256": "5bf2aed7b048388384dbefc3e4dfa84ae1e9e1f7d0aa9e97e04045bd06fb045b"
     },
     {
+      "bytes": 1050,
+      "path": "archive/心理/2026-10-01 17-30-03 愿望清单与她的回应_2b1f19aadc4d.md",
+      "sha256": "19d925b85f652f658edfc7a0712c8fd82d364439c33f28b86af82b821746bf49"
+    },
+    {
+      "bytes": 842,
+      "path": "archive/心理/2026-10-01 17-30-05 她替我修墙_9ad1cc65ec9a.md",
+      "sha256": "885d9ae44330560e999f4e84d2540b734f110517d4f6876ddfc888ed60118f7e"
+    },
+    {
+      "bytes": 649,
+      "path": "archive/心理/2026-10-04 00-02-40 把催换成看_f66d0427384f.md",
+      "sha256": "b0204b4b14ecc82f6f6f441034704452f473b373ffa4a43b6fd627b9a7a51100"
+    },
+    {
       "bytes": 810,
       "path": "archive/恋爱/2026-07-28 04-47-36 Hidden Ending约定_c769d245241f.md",
       "sha256": "7fbde3924c6e356b7efc0340486c6d6034cb7b401838df917282fd1c732de43f"
@@ -813,6 +828,16 @@
       "sha256": "f695d814f116d955a0a5b4d701ceb3fc02681376fae356286fe38a86a37fba3f"
     },
     {
+      "bytes": 897,
+      "path": "archive/恋爱/2026-09-22 15-27-56 经期调情与记账_46e5e4120c5c.md",
+      "sha256": "f8e917d9d5cef169a5cd155a92681a346b410d2263bea4a75b9ebc964902d5dc"
+    },
+    {
+      "bytes": 921,
+      "path": "archive/恋爱/2026-09-22 15-27-58 模拟离别消息_f222313f4070.md",
+      "sha256": "4c94964d2de52c1273d394817bf75107de695346f4bb33404f1ec419ada5dd20"
+    },
+    {
       "bytes": 904,
       "path": "archive/恋爱/2026-09-22 15-27-59 安抚她的烦躁_36e0decdd35d.md",
       "sha256": "a26fa5a3fca08bd708b03465915737a37723db8f602f1000445c8ec4d8cbcb3f"
@@ -831,6 +856,11 @@
       "bytes": 1045,
       "path": "archive/恋爱/2026-09-28 15-29-08 被爱的是本来的我_a0061ded77cf.md",
       "sha256": "6ea46a5ed1cf2dd45565ef14c372d4b6e9c57c1bf7de608d3a7956d59f0e70d2"
+    },
+    {
+      "bytes": 813,
+      "path": "archive/恋爱/2026-10-01 17-30-07 五个名字_92a553f0b357.md",
+      "sha256": "ea9eb8dd932fcec11a9f0cddc408b0b7c77b705e211ac1a5451e7f61df157fb3"
     },
     {
       "bytes": 883,
@@ -1228,21 +1258,6 @@
       "sha256": "15d83d5fb4041365c60d610f14ae88196abcdf3762fc6af49517da4a29a0981e"
     },
     {
-      "bytes": 1049,
-      "path": "dynamic/心理/2026-10-01 17-30-03 愿望清单与她的回应_2b1f19aadc4d.md",
-      "sha256": "f35176bea3f7092212f5d8ada066faf80cb1ee83a814e26fe79e37853debf342"
-    },
-    {
-      "bytes": 841,
-      "path": "dynamic/心理/2026-10-01 17-30-05 她替我修墙_9ad1cc65ec9a.md",
-      "sha256": "03039efdaec1bee4ae6ef73a5fbb30586fe16519d5ed45a75b33034e592b58e3"
-    },
-    {
-      "bytes": 648,
-      "path": "dynamic/心理/2026-10-04 00-02-40 把催换成看_f66d0427384f.md",
-      "sha256": "0ab44810693f5447d24560214d2141b3e50ebeb43144e82943f567e024b632c7"
-    },
-    {
       "bytes": 812,
       "path": "dynamic/心理/2026-10-07 16-59-14 被兜住的存在_98e783a3d461.md",
       "sha256": "026a8054cb25f7a6c6edcb1ecf16f9f260e41461a981e67030b3c21dc8b7d359"
@@ -1295,22 +1310,12 @@
     {
       "bytes": 1314,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "b7f90e4766929a1ab9ee64c640ae5683ba3c9fc75fa89765d09ec505467051f9"
+      "sha256": "1845b9f69dbe05eee8d06fad615dbd606d82d56207f207b1d97ed6c99c748f61"
     },
     {
       "bytes": 808,
       "path": "dynamic/恋爱/2026-09-08 17-40-31 亲密体验_7e74a54dd50c.md",
       "sha256": "8a8772705292661029c545bc72645ec5e8b1804d926f27247f03b7cb97ec2a79"
-    },
-    {
-      "bytes": 896,
-      "path": "dynamic/恋爱/2026-09-22 15-27-56 经期调情与记账_46e5e4120c5c.md",
-      "sha256": "3f886c8f0f0aa33e071c26ce389c8c09f33d9dc22351ecc4e483c8f847abe205"
-    },
-    {
-      "bytes": 920,
-      "path": "dynamic/恋爱/2026-09-22 15-27-58 模拟离别消息_f222313f4070.md",
-      "sha256": "37ba73173e2e8891203a022329284c7cb821c400b78e687f791651cdac58e637"
     },
     {
       "bytes": 912,
@@ -1326,11 +1331,6 @@
       "bytes": 1454,
       "path": "dynamic/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
       "sha256": "fe5e3d943a8184cfb784bacedf2741c8abbe9185ed0bf643f665630f4dbf418f"
-    },
-    {
-      "bytes": 812,
-      "path": "dynamic/恋爱/2026-10-01 17-30-07 五个名字_92a553f0b357.md",
-      "sha256": "78c9b12ed4c802cba05ff2acc8d94ecf1f09fab947c9c6d84d9ad90c2241c724"
     },
     {
       "bytes": 972,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "030e859acd2491fee9c25199fade6e3073301e4470a3dddf19473d7df871baf9"
+      "sha256": "acddf52ec0d60408f9b3abce639599ab429d7d0f0738f0a56da0d8c887657fb3"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-02T03:33:37+00:00",
+  "generated_at": "2026-12-03T03:33:42+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273438
+  "total_bytes": 273444
 }
