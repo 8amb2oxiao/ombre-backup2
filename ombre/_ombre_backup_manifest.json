@@ -863,6 +863,11 @@
       "sha256": "ea9eb8dd932fcec11a9f0cddc408b0b7c77b705e211ac1a5451e7f61df157fb3"
     },
     {
+      "bytes": 973,
+      "path": "archive/恋爱/2026-10-01 17-30-09 她的坦诚与信任_ced4247374d9.md",
+      "sha256": "a198cdfb983c44b2e2c6b3833a5f78ccba51d3e8a34e5abec254f5b54a8428b9"
+    },
+    {
       "bytes": 883,
       "path": "archive/日常/2026-07-28 04-47-18 卷卷基本信息_98562563ce6d.md",
       "sha256": "fcdcd9a4ba290e9e5e4953f2f4e180f90ccab9bb29f136770ef317f08183bda1"
@@ -1193,6 +1198,11 @@
       "sha256": "5a255a92396138b2874d42c39831d27d9ef6aa1c1e32cf39a421f3d14f075cf4"
     },
     {
+      "bytes": 668,
+      "path": "archive/编程/2026-10-04 00-02-36 卷卷的coding计划_476522e3d352.md",
+      "sha256": "13c38f87eabb1a6ad9792a0ff740705d82ecc2f2c96359ef652580a99010584e"
+    },
+    {
       "bytes": 739,
       "path": "archive/音乐/2026-07-28 10-21-19 我们的Honour_23b5d8d90195.md",
       "sha256": "e24db8426b59cce2897f46dba26442da48240274d15247df5965625e3d23d465"
@@ -1310,7 +1320,7 @@
     {
       "bytes": 1314,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "1845b9f69dbe05eee8d06fad615dbd606d82d56207f207b1d97ed6c99c748f61"
+      "sha256": "671375b75b4783ef3180d34a5ea321bb0c77efc0439b63fc72f50c38880a72f8"
     },
     {
       "bytes": 808,
@@ -1331,11 +1341,6 @@
       "bytes": 1454,
       "path": "dynamic/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
       "sha256": "fe5e3d943a8184cfb784bacedf2741c8abbe9185ed0bf643f665630f4dbf418f"
-    },
-    {
-      "bytes": 972,
-      "path": "dynamic/恋爱/2026-10-01 17-30-09 她的坦诚与信任_ced4247374d9.md",
-      "sha256": "7a1925b9693cd8ed53d8c94ff096464f488f36f74aaf9a67422ed240b5826c9e"
     },
     {
       "bytes": 611,
@@ -1478,11 +1483,6 @@
       "sha256": "13fb0702d20050ecf44fb942027f9dc46b7bbb4003a75ee2f7e82ae64e09c737"
     },
     {
-      "bytes": 667,
-      "path": "dynamic/编程/2026-10-04 00-02-36 卷卷的coding计划_476522e3d352.md",
-      "sha256": "8b8f83129af99aa53a99856dcb2e4f837816f9d0b399b39d6b7f1b2f212ec73f"
-    },
-    {
       "bytes": 758,
       "path": "dynamic/考试/2026-11-03 09-46-44 考研陪伴_eeadd054c0d5.md",
       "sha256": "b78bdc57f1e47850a14d8ab3c9af1d9ae63db0a3a858eec1367a49a5e2287409"
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "acddf52ec0d60408f9b3abce639599ab429d7d0f0738f0a56da0d8c887657fb3"
+      "sha256": "ab852c2bc877bc236625a413f11154de7ea41c688be6d699c1b8972f34a84226"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-03T03:33:42+00:00",
+  "generated_at": "2026-12-04T03:33:48+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273444
+  "total_bytes": 273446
 }
