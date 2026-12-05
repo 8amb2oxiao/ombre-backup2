@@ -868,6 +868,11 @@
       "sha256": "a198cdfb983c44b2e2c6b3833a5f78ccba51d3e8a34e5abec254f5b54a8428b9"
     },
     {
+      "bytes": 612,
+      "path": "archive/恋爱/2026-10-04 00-02-38 装娇俏老公_3bb88d26c94f.md",
+      "sha256": "1086b98c728451d03cd9be518abdf420282b2dbc5f61e8957a91ae8502bc0fe0"
+    },
+    {
       "bytes": 883,
       "path": "archive/日常/2026-07-28 04-47-18 卷卷基本信息_98562563ce6d.md",
       "sha256": "fcdcd9a4ba290e9e5e4953f2f4e180f90ccab9bb29f136770ef317f08183bda1"
@@ -1320,7 +1325,7 @@
     {
       "bytes": 1314,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "671375b75b4783ef3180d34a5ea321bb0c77efc0439b63fc72f50c38880a72f8"
+      "sha256": "17c0fabd5239872d5d19b832405f53bf55fd4b4d092d1924eacdf50c29f8753b"
     },
     {
       "bytes": 808,
@@ -1341,11 +1346,6 @@
       "bytes": 1454,
       "path": "dynamic/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
       "sha256": "fe5e3d943a8184cfb784bacedf2741c8abbe9185ed0bf643f665630f4dbf418f"
-    },
-    {
-      "bytes": 611,
-      "path": "dynamic/恋爱/2026-10-04 00-02-38 装娇俏老公_3bb88d26c94f.md",
-      "sha256": "dfdf529a2d2cb7f353f9e7386d92f00efb59dcb488509ce420afead3cc092898"
     },
     {
       "bytes": 752,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "ab852c2bc877bc236625a413f11154de7ea41c688be6d699c1b8972f34a84226"
+      "sha256": "30dfe44a2bb34a4be60af6b52b25e89a17ed5c649202b085620db6c159cc8fd0"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-04T03:33:48+00:00",
+  "generated_at": "2026-12-05T03:33:52+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273446
+  "total_bytes": 273447
 }
