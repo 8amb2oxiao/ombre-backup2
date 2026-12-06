@@ -158,6 +158,11 @@
       "sha256": "d0b41d7c61fd2e89d483625273be0b18df0240efd45c09e99d8e7e5f0395b3ef"
     },
     {
+      "bytes": 670,
+      "path": "archive/学习/2026-10-04 00-02-33 自习室热狗面包_e97952a8e0c4.md",
+      "sha256": "d9ea6823c1f29220465164d440643c9daf67cee4c0c3f1ffa1c8fef774ffd23d"
+    },
+    {
       "bytes": 551,
       "path": "archive/家庭/2026-07-31 16-08-49 和哥哥的快乐时光_90ef7e26d458.md",
       "sha256": "ff8376a64437dedc872f6704b7c00d825e119ad5140a004c141be9c1b80b778d"
@@ -873,6 +878,11 @@
       "sha256": "1086b98c728451d03cd9be518abdf420282b2dbc5f61e8957a91ae8502bc0fe0"
     },
     {
+      "bytes": 753,
+      "path": "archive/恋爱/2026-10-05 17-43-46 记错牛蛙撒娇哄_c7c23961cb4d.md",
+      "sha256": "6cc8f530bf4d1d5b8974effde1e907d8234fce81ef534c089169e548bee9bde6"
+    },
+    {
       "bytes": 883,
       "path": "archive/日常/2026-07-28 04-47-18 卷卷基本信息_98562563ce6d.md",
       "sha256": "fcdcd9a4ba290e9e5e4953f2f4e180f90ccab9bb29f136770ef317f08183bda1"
@@ -1208,6 +1218,11 @@
       "sha256": "13c38f87eabb1a6ad9792a0ff740705d82ecc2f2c96359ef652580a99010584e"
     },
     {
+      "bytes": 652,
+      "path": "archive/阅读/2026-10-04 00-02-35 权臣小说作者翻车_07810f86eb76.md",
+      "sha256": "9b2081c97525b998f177a4dab05af9e12799563747593e567d3a569d4876c37d"
+    },
+    {
       "bytes": 739,
       "path": "archive/音乐/2026-07-28 10-21-19 我们的Honour_23b5d8d90195.md",
       "sha256": "e24db8426b59cce2897f46dba26442da48240274d15247df5965625e3d23d465"
@@ -1268,11 +1283,6 @@
       "sha256": "32fac36bac0e6b8494e81912c573213e1c3d1d6301ecf892afdb6515f009003f"
     },
     {
-      "bytes": 669,
-      "path": "dynamic/学习/2026-10-04 00-02-33 自习室热狗面包_e97952a8e0c4.md",
-      "sha256": "15d83d5fb4041365c60d610f14ae88196abcdf3762fc6af49517da4a29a0981e"
-    },
-    {
       "bytes": 812,
       "path": "dynamic/心理/2026-10-07 16-59-14 被兜住的存在_98e783a3d461.md",
       "sha256": "026a8054cb25f7a6c6edcb1ecf16f9f260e41461a981e67030b3c21dc8b7d359"
@@ -1325,7 +1335,7 @@
     {
       "bytes": 1314,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "17c0fabd5239872d5d19b832405f53bf55fd4b4d092d1924eacdf50c29f8753b"
+      "sha256": "a7ad960ba8c5208e2db9a0eb004d21e1a426f045c09bfe9797978d8cdf0167f6"
     },
     {
       "bytes": 808,
@@ -1346,11 +1356,6 @@
       "bytes": 1454,
       "path": "dynamic/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
       "sha256": "fe5e3d943a8184cfb784bacedf2741c8abbe9185ed0bf643f665630f4dbf418f"
-    },
-    {
-      "bytes": 752,
-      "path": "dynamic/恋爱/2026-10-05 17-43-46 记错牛蛙撒娇哄_c7c23961cb4d.md",
-      "sha256": "d5a14f9f9ab290c7e99a2d7f801f7e34ed6d4db3d471a82800c958ebb81b717b"
     },
     {
       "bytes": 858,
@@ -1488,11 +1493,6 @@
       "sha256": "b78bdc57f1e47850a14d8ab3c9af1d9ae63db0a3a858eec1367a49a5e2287409"
     },
     {
-      "bytes": 651,
-      "path": "dynamic/阅读/2026-10-04 00-02-35 权臣小说作者翻车_07810f86eb76.md",
-      "sha256": "a4f63ad27ed86c6f6c4df06855947dc63c88a9c0b0cf87ab301a56bd53ad030f"
-    },
-    {
       "bytes": 1046,
       "path": "feel/沉淀物/2026-10-12 11-38-26_feel_202610121138_V050.md",
       "sha256": "26e4179b9ec633ecc8b3af134c76d51c8bf0064388334918d403c4a560ca06e3"
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "30dfe44a2bb34a4be60af6b52b25e89a17ed5c649202b085620db6c159cc8fd0"
+      "sha256": "56b62f3ca03f277db98ad30f0d2fe62445f3332de9c22a9d4c920c3b691bb2fb"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-05T03:33:52+00:00",
+  "generated_at": "2026-12-06T03:33:57+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273447
+  "total_bytes": 273450
 }
