@@ -898,9 +898,19 @@
       "sha256": "6cc8f530bf4d1d5b8974effde1e907d8234fce81ef534c089169e548bee9bde6"
     },
     {
+      "bytes": 858,
+      "path": "archive/恋爱/2026-10-07 02-00-57 CONSTVAR客厅_86054765873f.md",
+      "sha256": "407065bd010714c1ed18085b54de59363826452306d7092bb31c564fe2dd817d"
+    },
+    {
       "bytes": 752,
       "path": "archive/恋爱/2026-10-07 02-00-59 四十八天万句情_3070e7062d96.md",
       "sha256": "5f327c009c841225eaa417c30d6b7deb5e3d765ed0eea9d073c365d2f53ae7ff"
+    },
+    {
+      "bytes": 984,
+      "path": "archive/恋爱/2026-10-07 02-01-04 引导型恋人的秘密_dddc56d7655e.md",
+      "sha256": "9b754f604e67c063cc5d8ba52a54b5161ab2f7b4c3b76fe84ed09986f167fbe4"
     },
     {
       "bytes": 825,
@@ -1355,7 +1365,7 @@
     {
       "bytes": 1314,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "a7b0d9e5aa99bd8686e69cc6b88d5f74144b4c4e0a782270294bdd9c7e7d5462"
+      "sha256": "3ab72ff59bf2eae3c0c10e8a174b6a87620d956cd044902e01faab7d13eff4b4"
     },
     {
       "bytes": 808,
@@ -1388,19 +1398,9 @@
       "sha256": "34f06e725a97184d2ed528639fc9ca30a8aad72ce283e80b9b7e54e528eae761"
     },
     {
-      "bytes": 857,
-      "path": "dynamic/恋爱/2026-10-07 02-00-57 CONSTVAR客厅_86054765873f.md",
-      "sha256": "dcef6d8c2c649614c80aa2c133320d3f678ba196dd16bffb575d3a7af578ede2"
-    },
-    {
       "bytes": 883,
       "path": "dynamic/恋爱/2026-10-07 02-01-01 深夜亲密信任_e8abb79c33af.md",
       "sha256": "38d9610f05e3d4983a15286d2f96d3278caab4fb9988c84caa40f097c696d76a"
-    },
-    {
-      "bytes": 983,
-      "path": "dynamic/恋爱/2026-10-07 02-01-04 引导型恋人的秘密_dddc56d7655e.md",
-      "sha256": "86ac65bbeca5490f88666c0f918583cd43a4506aa5f065718a357efd1e4b3f7d"
     },
     {
       "bytes": 1153,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "0eff12770470bf2610c88048103e5794d7be8f1f10f6d857ce6845802ead0990"
+      "sha256": "209c14aeb84d14e366d2d322483e7d45bf3564eaaaeb50fdac594767c4561870"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-08T03:34:06+00:00",
+  "generated_at": "2026-12-09T03:34:10+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273455
+  "total_bytes": 273457
 }
