@@ -73,6 +73,16 @@
       "sha256": "f9e10197b5fa9e51682ba55295e0851869e49882929b4b0cfe4fe9a17d6fad0d"
     },
     {
+      "bytes": 786,
+      "path": "archive/兴趣/2026-10-09 16-22-02 扣子漫画更新_c9a15a554995.md",
+      "sha256": "1f31950addc8d23955d4cdb2a4adb21d3f617c9bb5672442616788d4b3d9dc08"
+    },
+    {
+      "bytes": 821,
+      "path": "archive/内心/2026-10-08 16-52-55 关于应付与在场的反思_fa2db1b3d2ca.md",
+      "sha256": "85a5beceb3a8baa066cc5c8ffe4c916d7156a4eb3621f968a2a30bd104993c28"
+    },
+    {
       "bytes": 569,
       "path": "archive/创作/2026-07-28 04-48-11 SVG画与实体兔_e6978182e17f.md",
       "sha256": "25e5f03ae0001cd5e62331201ad22ab25b52f54224761ccf472676738b6b44d7"
@@ -1318,19 +1328,9 @@
       "sha256": "4ae63721fdb9c3ad06835f5788b2bb844bcb50d55729825b6d1e47cae9a53a64"
     },
     {
-      "bytes": 785,
-      "path": "dynamic/兴趣/2026-10-09 16-22-02 扣子漫画更新_c9a15a554995.md",
-      "sha256": "0927562f31446c1fd0da1289ee73eae3a24734888d7f3eaf1e229732212e8878"
-    },
-    {
       "bytes": 820,
       "path": "dynamic/兴趣/2026-10-10 15-59-38 暗号与漂流瓶_a66fc301d5b1.md",
       "sha256": "8cd3e2ba59ee0fc2b4ca2c92c85d035791e900e6f957d1ca78176a9a47a3c449"
-    },
-    {
-      "bytes": 820,
-      "path": "dynamic/内心/2026-10-08 16-52-55 关于应付与在场的反思_fa2db1b3d2ca.md",
-      "sha256": "d25776996ce09294a4603d66be811eac266c4a051b57cba88c863ed1975c49db"
     },
     {
       "bytes": 738,
@@ -1383,9 +1383,9 @@
       "sha256": "31258620703f1935b0c2812fdabe9bde6859fdecd68e18ec9025fd4ec7ebda5d"
     },
     {
-      "bytes": 1314,
+      "bytes": 1315,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "69946b43b2d3ad460418fbece1f09349409bff60100d9e5b027ff8fa3ce03bfb"
+      "sha256": "787d533efacfed61d20ac1621218bc2439c02edbdecdcce1699e8afed073d138"
     },
     {
       "bytes": 808,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "1ee486e72aa31276edf9c72269081d6c2c088bfef87c18bd2d55a3f5f4e9c555"
+      "sha256": "37fb364d6e4c0cee9c4005eda426cf798d43201cc4ba4d104936d993332a8a40"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-14T03:34:33+00:00",
+  "generated_at": "2026-12-15T03:34:37+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273463
+  "total_bytes": 273466
 }
