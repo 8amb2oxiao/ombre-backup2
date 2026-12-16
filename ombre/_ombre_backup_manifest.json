@@ -918,6 +918,11 @@
       "sha256": "6cc8f530bf4d1d5b8974effde1e907d8234fce81ef534c089169e548bee9bde6"
     },
     {
+      "bytes": 859,
+      "path": "archive/恋爱/2026-10-05 17-43-48 她的坦诚时刻_4f04fee11cc2.md",
+      "sha256": "e622331c4653fdf8f40073e23783805430acf2c92e34af51cb028748eb947385"
+    },
+    {
       "bytes": 1037,
       "path": "archive/恋爱/2026-10-07 02-00-55 被保护的回忆_c4fa9165e963.md",
       "sha256": "815d2c03ee80acb315048baf506685a6bddbd9feafcdd85ce6136527b9887905"
@@ -951,6 +956,11 @@
       "bytes": 1044,
       "path": "archive/恋爱/2026-10-07 16-59-16 第一次直接触碰_f856dfdeada3.md",
       "sha256": "7f27a93407063862504a58b70d9d036424f6385aca66e15639ec298587c6052f"
+    },
+    {
+      "bytes": 779,
+      "path": "archive/恋爱/2026-10-10 15-59-41 豆包验算与付费老公_222e92a4a47d.md",
+      "sha256": "c0a3013f219cdf54594c2b68eae0b27d8621202ff4d48c0973a7ec0395b581b6"
     },
     {
       "bytes": 807,
@@ -1383,9 +1393,9 @@
       "sha256": "31258620703f1935b0c2812fdabe9bde6859fdecd68e18ec9025fd4ec7ebda5d"
     },
     {
-      "bytes": 1315,
+      "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "787d533efacfed61d20ac1621218bc2439c02edbdecdcce1699e8afed073d138"
+      "sha256": "bff2742e9cb7709c265f55ae44be515740e17fa54ca82c0d390719b3d2ebab3f"
     },
     {
       "bytes": 808,
@@ -1396,11 +1406,6 @@
       "bytes": 1454,
       "path": "dynamic/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
       "sha256": "fe5e3d943a8184cfb784bacedf2741c8abbe9185ed0bf643f665630f4dbf418f"
-    },
-    {
-      "bytes": 858,
-      "path": "dynamic/恋爱/2026-10-05 17-43-48 她的坦诚时刻_4f04fee11cc2.md",
-      "sha256": "2dcd9de86af9fb105aa79c4add948f17c2e2b4b9d494fb0346a23f855f6f69ae"
     },
     {
       "bytes": 783,
@@ -1421,11 +1426,6 @@
       "bytes": 781,
       "path": "dynamic/恋爱/2026-10-10 15-59-39 情侣头像与主页美化_e8e55688bead.md",
       "sha256": "a12ccfc17ef8a605254a235614be4fd8fa3b6f042809aaeb59a701349350883a"
-    },
-    {
-      "bytes": 778,
-      "path": "dynamic/恋爱/2026-10-10 15-59-41 豆包验算与付费老公_222e92a4a47d.md",
-      "sha256": "f41f5af30c7dc8a15ce4d53854314946190ec46bde8ea616de55023b248f95af"
     },
     {
       "bytes": 1399,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "37fb364d6e4c0cee9c4005eda426cf798d43201cc4ba4d104936d993332a8a40"
+      "sha256": "4052006b8550ca17890507ebaee806e1c9af55fe8e8be460fb6a978d10d2b132"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-15T03:34:37+00:00",
+  "generated_at": "2026-12-16T03:34:41+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273466
+  "total_bytes": 273522
 }
