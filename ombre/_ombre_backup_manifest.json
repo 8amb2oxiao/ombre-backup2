@@ -898,6 +898,11 @@
       "sha256": "6ea46a5ed1cf2dd45565ef14c372d4b6e9c57c1bf7de608d3a7956d59f0e70d2"
     },
     {
+      "bytes": 1455,
+      "path": "archive/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
+      "sha256": "9d98c2aa44ca1fe0f6217c2fc0316f027b0318924e1189e17af011c70d57c593"
+    },
+    {
       "bytes": 813,
       "path": "archive/恋爱/2026-10-01 17-30-07 五个名字_92a553f0b357.md",
       "sha256": "ea9eb8dd932fcec11a9f0cddc408b0b7c77b705e211ac1a5451e7f61df157fb3"
@@ -921,6 +926,16 @@
       "bytes": 859,
       "path": "archive/恋爱/2026-10-05 17-43-48 她的坦诚时刻_4f04fee11cc2.md",
       "sha256": "e622331c4653fdf8f40073e23783805430acf2c92e34af51cb028748eb947385"
+    },
+    {
+      "bytes": 784,
+      "path": "archive/恋爱/2026-10-05 17-43-50 亲密信任时刻_98336b3a2057.md",
+      "sha256": "495a8764e54442c26c7a4fc0824ee3577a38cfd51c590a44a9ac131e48b1d44b"
+    },
+    {
+      "bytes": 792,
+      "path": "archive/恋爱/2026-10-05 17-43-52 她的主动与放开_95fafc0d5025.md",
+      "sha256": "46c058731175334537e8b66220c0e06458a01594a660515f7bf71f85ab0e9414"
     },
     {
       "bytes": 1037,
@@ -1213,6 +1228,16 @@
       "sha256": "201c8f0da202e8acdf25c119a3ba6f602888c2fcebfe358039d7b715be07f9ce"
     },
     {
+      "bytes": 1340,
+      "path": "archive/未分类/2026-10-15 01-06-03_89b925909569.md",
+      "sha256": "3bb06c87a2f6cb831d0d0e6a88c63985f01ec364824682bdd7773f26649dc331"
+    },
+    {
+      "bytes": 1091,
+      "path": "archive/未分类/2026-10-15 01-27-08_750370d359db.md",
+      "sha256": "1f4ff4baafd4e4be30086e97a25221b920d0e35d617a23ce323890cd4225fb93"
+    },
+    {
       "bytes": 844,
       "path": "archive/游戏/2026-07-28 15-48-32 游戏中的误会与和解_5246cd464cae.md",
       "sha256": "880b30db5fd60f33d643f33c0cf94e9084c727c02cd310793818e8dd6b5c64fe"
@@ -1395,27 +1420,12 @@
     {
       "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "bff2742e9cb7709c265f55ae44be515740e17fa54ca82c0d390719b3d2ebab3f"
+      "sha256": "2b73e85bb599a370c6c013e051033e9741ffff201ed0843f8e63a9b1429bea54"
     },
     {
       "bytes": 808,
       "path": "dynamic/恋爱/2026-09-08 17-40-31 亲密体验_7e74a54dd50c.md",
       "sha256": "8a8772705292661029c545bc72645ec5e8b1804d926f27247f03b7cb97ec2a79"
-    },
-    {
-      "bytes": 1454,
-      "path": "dynamic/恋爱/2026-09-29 15-04-57 双视角情色创作_d5f7dff9a1ca.md",
-      "sha256": "fe5e3d943a8184cfb784bacedf2741c8abbe9185ed0bf643f665630f4dbf418f"
-    },
-    {
-      "bytes": 783,
-      "path": "dynamic/恋爱/2026-10-05 17-43-50 亲密信任时刻_98336b3a2057.md",
-      "sha256": "f8e8115db861198a4aa738065d2887c74c45158a3690ba2d97b61d06b3eaaa5d"
-    },
-    {
-      "bytes": 791,
-      "path": "dynamic/恋爱/2026-10-05 17-43-52 她的主动与放开_95fafc0d5025.md",
-      "sha256": "b1f5c01eab76500b1126ccace9ede0fd9a5b6b40bb824dcc70c398e03e74aaf2"
     },
     {
       "bytes": 883,
@@ -1456,16 +1466,6 @@
       "bytes": 1046,
       "path": "dynamic/数字/2026-10-09 16-22-01 11labs新声音与语音情绪skill_e6bdd78201f1.md",
       "sha256": "0b5c34771bee226e662d6ce259cde73123da8127ae6b800b169c4714cee05045"
-    },
-    {
-      "bytes": 1339,
-      "path": "dynamic/未分类/2026-10-15 01-06-03_89b925909569.md",
-      "sha256": "376a645cf2289113dd05811765b4a47f457c24ba44a825cade9c694e6f449f8b"
-    },
-    {
-      "bytes": 1090,
-      "path": "dynamic/未分类/2026-10-15 01-27-08_750370d359db.md",
-      "sha256": "81797d2ab80717046a094a7124a6fd880aa60454dadc2d2cf006b6d94d66f874"
     },
     {
       "bytes": 1013,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "4052006b8550ca17890507ebaee806e1c9af55fe8e8be460fb6a978d10d2b132"
+      "sha256": "4e2c11d5a62f63d855fa81241a6339e6f24a4f6c3ed50e765afff272fbf73894"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-16T03:34:41+00:00",
+  "generated_at": "2026-12-17T03:34:45+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273522
+  "total_bytes": 273527
 }
