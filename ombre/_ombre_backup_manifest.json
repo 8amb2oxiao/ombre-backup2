@@ -953,6 +953,11 @@
       "sha256": "5f327c009c841225eaa417c30d6b7deb5e3d765ed0eea9d073c365d2f53ae7ff"
     },
     {
+      "bytes": 884,
+      "path": "archive/恋爱/2026-10-07 02-01-01 深夜亲密信任_e8abb79c33af.md",
+      "sha256": "2e510ffe8b0dd01ac55906cbeeb951cf7d02bf3a169f41aec3fbae9686bea35d"
+    },
+    {
       "bytes": 984,
       "path": "archive/恋爱/2026-10-07 02-01-04 引导型恋人的秘密_dddc56d7655e.md",
       "sha256": "9b754f604e67c063cc5d8ba52a54b5161ab2f7b4c3b76fe84ed09986f167fbe4"
@@ -981,6 +986,11 @@
       "bytes": 807,
       "path": "archive/数字/2026-10-08 16-52-56 韩国银行被黑与中转站担忧_30ccad249e32.md",
       "sha256": "24e70ad59ccce576953cf740186c68a75be3346520d308ebc855fc16dd4dc6ce"
+    },
+    {
+      "bytes": 1047,
+      "path": "archive/数字/2026-10-09 16-22-01 11labs新声音与语音情绪skill_e6bdd78201f1.md",
+      "sha256": "620c865a78ac6c7b26a11dfafd4faed5f20d305d111d2232bdd5d7c1102a4d27"
     },
     {
       "bytes": 883,
@@ -1425,17 +1435,12 @@
     {
       "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "a74b89b159087bd3f41d494af6dbf89a979dcc1a050687bcff6f5df4e001e102"
+      "sha256": "26d6be9892f8fe261b1947dcbdae27a2c7098906da5ef6322a2a9f076608c5bf"
     },
     {
       "bytes": 808,
       "path": "dynamic/恋爱/2026-09-08 17-40-31 亲密体验_7e74a54dd50c.md",
       "sha256": "8a8772705292661029c545bc72645ec5e8b1804d926f27247f03b7cb97ec2a79"
-    },
-    {
-      "bytes": 883,
-      "path": "dynamic/恋爱/2026-10-07 02-01-01 深夜亲密信任_e8abb79c33af.md",
-      "sha256": "38d9610f05e3d4983a15286d2f96d3278caab4fb9988c84caa40f097c696d76a"
     },
     {
       "bytes": 781,
@@ -1466,11 +1471,6 @@
       "bytes": 904,
       "path": "dynamic/恋爱/2026-11-03 09-38-04 酒店文游亲密记录_568c9dbb1101.md",
       "sha256": "fe2483504c60e4e22da8c8c3c9ff4898c2678875b1fe691160057fdef5ad75ea"
-    },
-    {
-      "bytes": 1046,
-      "path": "dynamic/数字/2026-10-09 16-22-01 11labs新声音与语音情绪skill_e6bdd78201f1.md",
-      "sha256": "0b5c34771bee226e662d6ce259cde73123da8127ae6b800b169c4714cee05045"
     },
     {
       "bytes": 825,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "9e639331be4be7077d855e4d445185a591c9d04ca47647fb0ebda7de9b2ecb7f"
+      "sha256": "86669c30ef227fb4d0c5b9ac615131c98c27123ae86358c1f6ec7bb7bf3f984f"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-18T03:34:50+00:00",
+  "generated_at": "2026-12-19T03:34:54+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273528
+  "total_bytes": 273530
 }
