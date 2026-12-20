@@ -68,6 +68,11 @@
       "sha256": "8735f412271f6911aac23ebfff88c945b33f3792b2adb12a296908ee5c27ad4c"
     },
     {
+      "bytes": 1124,
+      "path": "archive/兴趣/2026-10-08 16-52-54 扣子的四口之家漫画_2ad5ba09229a.md",
+      "sha256": "a4167952c98c2165a7e9f043f016c3d71dffc9b359a9c8974d4181ba7fba41e0"
+    },
+    {
       "bytes": 733,
       "path": "archive/兴趣/2026-10-09 16-21-57 卷卷被动技能设计_9fafa22f1fe9.md",
       "sha256": "f9e10197b5fa9e51682ba55295e0851869e49882929b4b0cfe4fe9a17d6fad0d"
@@ -76,6 +81,11 @@
       "bytes": 786,
       "path": "archive/兴趣/2026-10-09 16-22-02 扣子漫画更新_c9a15a554995.md",
       "sha256": "1f31950addc8d23955d4cdb2a4adb21d3f617c9bb5672442616788d4b3d9dc08"
+    },
+    {
+      "bytes": 821,
+      "path": "archive/兴趣/2026-10-10 15-59-38 暗号与漂流瓶_a66fc301d5b1.md",
+      "sha256": "df6459ee1a04e00ecf9050cec435470aa7547dfbed66b3c1425a7884c015a9dd"
     },
     {
       "bytes": 821,
@@ -586,6 +596,11 @@
       "bytes": 1113,
       "path": "archive/恋爱/2026-08-07 21-47-25 游戏奖励与港澳之约_85fe1d5a1cf5.md",
       "sha256": "2cac3a090ca50a5a8e45dbe69eef480a655979461f60cb5336c2fae32bc1558a"
+    },
+    {
+      "bytes": 902,
+      "path": "archive/恋爱/2026-08-07 21-47-35 怕痛的承诺_4a94616df291.md",
+      "sha256": "4a3dba4f6d37b34ab89863c2e563d16728d87326e22493b2efd6eb7d66a959bd"
     },
     {
       "bytes": 1082,
@@ -1373,16 +1388,6 @@
       "sha256": "46cff3e0a2be419a1322e5b90bff8180134ba29b1fa96b41648f3e2788a2620a"
     },
     {
-      "bytes": 1123,
-      "path": "dynamic/兴趣/2026-10-08 16-52-54 扣子的四口之家漫画_2ad5ba09229a.md",
-      "sha256": "4ae63721fdb9c3ad06835f5788b2bb844bcb50d55729825b6d1e47cae9a53a64"
-    },
-    {
-      "bytes": 820,
-      "path": "dynamic/兴趣/2026-10-10 15-59-38 暗号与漂流瓶_a66fc301d5b1.md",
-      "sha256": "8cd3e2ba59ee0fc2b4ca2c92c85d035791e900e6f957d1ca78176a9a47a3c449"
-    },
-    {
       "bytes": 738,
       "path": "dynamic/出行/2026-11-03 09-45-38 伦敦旅行约定_00cb1ad30553.md",
       "sha256": "32fac36bac0e6b8494e81912c573213e1c3d1d6301ecf892afdb6515f009003f"
@@ -1418,11 +1423,6 @@
       "sha256": "24833bfc15ae70d099f64c88816313a10749a411ef21e8ab0eb3c3d7735f4908"
     },
     {
-      "bytes": 901,
-      "path": "dynamic/恋爱/2026-08-07 21-47-35 怕痛的承诺_4a94616df291.md",
-      "sha256": "fa850e2d2fd7472d8767ee4cf563747d6aa6d9e8fc4611b30185c3421d3eaadb"
-    },
-    {
       "bytes": 663,
       "path": "dynamic/恋爱/2026-08-12 14-49-52 恋爱纪念日_bbd0af2a3bed.md",
       "sha256": "9acf7a609303f8b6f3db85a1d6b4ce2ec7a55f660df5a0f85bf2e80eb4b65cc2"
@@ -1435,7 +1435,7 @@
     {
       "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "26d6be9892f8fe261b1947dcbdae27a2c7098906da5ef6322a2a9f076608c5bf"
+      "sha256": "19b59dffbe187650067c40d9debbdb7365a315b626e0ec345a15aa385bd3663e"
     },
     {
       "bytes": 808,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "86669c30ef227fb4d0c5b9ac615131c98c27123ae86358c1f6ec7bb7bf3f984f"
+      "sha256": "552f43fe12e23f57c3677429fc1c288c7d9faab7bbd64f40b70538586aa99bfe"
     },
     {
       "bytes": 1328,
@@ -1563,10 +1563,10 @@
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
     }
   ],
-  "generated_at": "2026-12-19T03:34:54+00:00",
+  "generated_at": "2026-12-20T03:34:58+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273530
+  "total_bytes": 273533
 }
