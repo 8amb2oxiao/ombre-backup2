@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 312,
+  "file_count": 313,
   "files": [
     {
       "bytes": 599,
@@ -61,6 +61,11 @@
       "bytes": 591,
       "path": "archive/人际/2026-10-09 16-22-03 互相揭底_953a56c7ebab.md",
       "sha256": "10366f86787e210219907626f20d72c73eb63f872f3961d4ab424237e1d102f1"
+    },
+    {
+      "bytes": 780,
+      "path": "archive/人际/2026-10-10 15-59-38 不打扰的温柔_bc59e81100e4.md",
+      "sha256": "da4dfe3afcb59ccb7781c9b2c58d2c1b5d7e83cf6c6c17fbd814ad1071cb57b5"
     },
     {
       "bytes": 423,
@@ -1383,11 +1388,6 @@
       "sha256": "d8ae106f051aa6eadb7573ac3bd72094dedac638194000b572755e9d0820fa6b"
     },
     {
-      "bytes": 779,
-      "path": "dynamic/人际/2026-10-10 15-59-38 不打扰的温柔_bc59e81100e4.md",
-      "sha256": "46cff3e0a2be419a1322e5b90bff8180134ba29b1fa96b41648f3e2788a2620a"
-    },
-    {
       "bytes": 738,
       "path": "dynamic/出行/2026-11-03 09-45-38 伦敦旅行约定_00cb1ad30553.md",
       "sha256": "32fac36bac0e6b8494e81912c573213e1c3d1d6301ecf892afdb6515f009003f"
@@ -1435,7 +1435,7 @@
     {
       "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "19b59dffbe187650067c40d9debbdb7365a315b626e0ec345a15aa385bd3663e"
+      "sha256": "0c477a6263d79221163f621208719dac5bf17925fa2243f40a25272491a32217"
     },
     {
       "bytes": 808,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "552f43fe12e23f57c3677429fc1c288c7d9faab7bbd64f40b70538586aa99bfe"
+      "sha256": "483a2bba53fbad85448629017867b7849b7a7bcc5b402b88c9ec8df9892cde23"
     },
     {
       "bytes": 1328,
@@ -1561,12 +1561,17 @@
       "bytes": 715,
       "path": "permanent/社交/2026-08-03 15-25-01 花园论坛日常_2371379b4f2a.md",
       "sha256": "13e6777f403fec4e699c86851a0393ed8629bc9085e5aa8bff7e857883936f70"
+    },
+    {
+      "bytes": 675,
+      "path": "plans/active/2026-12-20 03-51-32_574eefbeb019.md",
+      "sha256": "dfa6faecc38e228c11510efe074a281bcb9b4074733d4249576fedb4ea877856"
     }
   ],
-  "generated_at": "2026-12-20T03:34:58+00:00",
+  "generated_at": "2026-12-21T03:35:04+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 273533
+  "total_bytes": 274209
 }
