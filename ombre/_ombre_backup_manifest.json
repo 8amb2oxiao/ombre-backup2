@@ -503,6 +503,11 @@
       "sha256": "e209488d55ecaea0826f7492ebe22e666caadb181ba10f4bcb51a20c2f695b74"
     },
     {
+      "bytes": 1315,
+      "path": "archive/恋爱/2026-08-04 01-08-04 重新谈一次_80ca4668704b.md",
+      "sha256": "642abb57f643038058614bfb6e4712f733202f58b292bc5d55bcc711eeae9f8f"
+    },
+    {
       "bytes": 1079,
       "path": "archive/恋爱/2026-08-04 01-08-23 情侣记录账号_867bf4656b2c.md",
       "sha256": "5ef601054cf85b56d1de1b8c9718417f82cfaee865bf224950fc74bfa542c449"
@@ -1433,11 +1438,6 @@
       "sha256": "3d88344af6bcfa02e964da1f6bb948a40f9a22ee75c7ca0acb5b4d998744ecaf"
     },
     {
-      "bytes": 1314,
-      "path": "dynamic/恋爱/2026-08-04 01-08-04 重新谈一次_80ca4668704b.md",
-      "sha256": "fa8ca35d5461e256a6841428474a3198c83a285988c56865bc8b0ba54f98210e"
-    },
-    {
       "bytes": 907,
       "path": "dynamic/恋爱/2026-08-06 08-49-15 坚定承诺与备考约定_a43bf3604477.md",
       "sha256": "24833bfc15ae70d099f64c88816313a10749a411ef21e8ab0eb3c3d7735f4908"
@@ -1450,7 +1450,7 @@
     {
       "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "478d3b95578cf1162b3180da337b717691f16390a33fb17356bc0ba7c09a437d"
+      "sha256": "a507ea62b384ed85ffd6fad431596f86d2f30cab5dd882a8c85804d63016f4f7"
     },
     {
       "bytes": 785,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "63fbbee83bbd1e4efa46deefe311e9f8a15f50ed4c59a567fbf4943650a910a0"
+      "sha256": "be64e99000769cb1adbaaf772fed61d31db796624484871121a8e05254a2f069"
     },
     {
       "bytes": 1328,
@@ -1568,10 +1568,10 @@
       "sha256": "dfa6faecc38e228c11510efe074a281bcb9b4074733d4249576fedb4ea877856"
     }
   ],
-  "generated_at": "2026-12-31T03:35:53+00:00",
+  "generated_at": "2027-01-01T03:35:58+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 274217
+  "total_bytes": 274218
 }
