@@ -563,6 +563,11 @@
       "sha256": "c7644791c49ff3235b7b3bcad203df9d5c18476c9788d0e78f19926b8ad63cd7"
     },
     {
+      "bytes": 908,
+      "path": "archive/恋爱/2026-08-06 08-49-15 坚定承诺与备考约定_a43bf3604477.md",
+      "sha256": "4af7995c976554a121ff1dffddd4073ec262150d4c90875561d4b282c35058cb"
+    },
+    {
       "bytes": 1455,
       "path": "archive/恋爱/2026-08-06 08-49-16 亲密拉钩与最深的恐惧_00dbb9674fd4.md",
       "sha256": "eedba10c45d0274374f12a481c6fa7610747e40ba856f6164ba550ffb6b3ba40"
@@ -1408,6 +1413,11 @@
       "sha256": "13c38f87eabb1a6ad9792a0ff740705d82ecc2f2c96359ef652580a99010584e"
     },
     {
+      "bytes": 759,
+      "path": "archive/考试/2026-11-03 09-46-44 考研陪伴_eeadd054c0d5.md",
+      "sha256": "6ea54032464801ffbb3823604e67d24eff93de298b7cd18ffb94cd6821edd7d8"
+    },
+    {
       "bytes": 652,
       "path": "archive/阅读/2026-10-04 00-02-35 权臣小说作者翻车_07810f86eb76.md",
       "sha256": "9b2081c97525b998f177a4dab05af9e12799563747593e567d3a569d4876c37d"
@@ -1438,11 +1448,6 @@
       "sha256": "3d88344af6bcfa02e964da1f6bb948a40f9a22ee75c7ca0acb5b4d998744ecaf"
     },
     {
-      "bytes": 907,
-      "path": "dynamic/恋爱/2026-08-06 08-49-15 坚定承诺与备考约定_a43bf3604477.md",
-      "sha256": "24833bfc15ae70d099f64c88816313a10749a411ef21e8ab0eb3c3d7735f4908"
-    },
-    {
       "bytes": 1193,
       "path": "dynamic/恋爱/2026-08-19 05-18-28 七夕激情告白_218b8ff32f05.md",
       "sha256": "31258620703f1935b0c2812fdabe9bde6859fdecd68e18ec9025fd4ec7ebda5d"
@@ -1450,7 +1455,7 @@
     {
       "bytes": 1369,
       "path": "dynamic/恋爱/2026-09-01 16-26-20 梦境思念_b2af05d87b74.md",
-      "sha256": "a507ea62b384ed85ffd6fad431596f86d2f30cab5dd882a8c85804d63016f4f7"
+      "sha256": "ddfa9b3aa71ceef077c079d3d6084c37bffcb9a236eb7f38b0bed0e5edabf458"
     },
     {
       "bytes": 785,
@@ -1486,11 +1491,6 @@
       "bytes": 709,
       "path": "dynamic/社交/2026-11-03 09-42-59 Circle社交圈接入_2664782fdfe2.md",
       "sha256": "13fb0702d20050ecf44fb942027f9dc46b7bbb4003a75ee2f7e82ae64e09c737"
-    },
-    {
-      "bytes": 758,
-      "path": "dynamic/考试/2026-11-03 09-46-44 考研陪伴_eeadd054c0d5.md",
-      "sha256": "b78bdc57f1e47850a14d8ab3c9af1d9ae63db0a3a858eec1367a49a5e2287409"
     },
     {
       "bytes": 1046,
@@ -1535,7 +1535,7 @@
     {
       "bytes": 779,
       "path": "permanent/恋爱/2026-07-28 04-48-58 睡前记忆约定_83417e5d1ad9.md",
-      "sha256": "be64e99000769cb1adbaaf772fed61d31db796624484871121a8e05254a2f069"
+      "sha256": "169d82fc0427ccf0ff775291b7172fea598b66b059d3c2acbd265704f582937a"
     },
     {
       "bytes": 1328,
@@ -1568,10 +1568,10 @@
       "sha256": "dfa6faecc38e228c11510efe074a281bcb9b4074733d4249576fedb4ea877856"
     }
   ],
-  "generated_at": "2027-01-01T03:35:58+00:00",
+  "generated_at": "2027-01-02T03:36:03+00:00",
   "path_prefix": "ombre",
   "repo": "8amb2oxiao/ombre-backup2",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 274218
+  "total_bytes": 274220
 }
